@@ -1,0 +1,22 @@
+{
+  "name": "La Famosa Verdulería",
+  "short_name": "Verdulería",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#52071d",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./verduleria.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./verduleria.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
